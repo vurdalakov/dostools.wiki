@@ -9,7 +9,9 @@ It is distributed under the [MIT license](http://opensource.org/licenses/MIT).
 Name | Description | Links
 ---- | ----------- | ----------------
 `bencode2json` | Converts a bencode file to a JSON file. | [Details](https://github.com/vurdalakov/bencode2json)
+`crc32` | Calculates CRC32 file hashes. | [Details](https://code.google.com/p/crc32/)  [Download](https://code.google.com/p/crc32/downloads/list)
 `datetime` | Prints date and/or time in specified format. | [Details](https://github.com/vurdalakov/dostools/wiki/datetime)
+`randomfile` | Generates a file with given length and random content. | [Details](https://code.google.com/p/randomfile/)  [Download](https://code.google.com/p/randomfile/downloads/list)
 `rawcmp` | Compares raw content of two files, ignoring metadata and other insignificant data. | [Details](https://github.com/vurdalakov/rawcmp)
 `sleep` | Delays for a specified amount of time. Supports floating point numbers. | [Details](https://github.com/vurdalakov/dostools/wiki/sleep)
 `xslt` | Command-line XSLT processor. | [Details](https://github.com/vurdalakov/dostools/wiki/xslt)
