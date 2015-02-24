@@ -1,6 +1,8 @@
 ##### Overview
 
-`xslt` is a command-line XSLT processor. It is a wrapper around [`XslCompiledTransform`](https://msdn.microsoft.com/en-us/library/system.xml.xsl.xslcompiledtransform.aspx) class.
+`xslt` is a command-line XSLT processor.
+
+It is a wrapper around [`XslCompiledTransform`](https://msdn.microsoft.com/en-us/library/system.xml.xsl.xslcompiledtransform.aspx) class.
 
 ##### Syntax
 
