@@ -2,6 +2,8 @@
 
 `clp` command-line tool saves, restores and parses Windows Clipboard files (.CLP).
 
+It is based on [ClipboardDotNet library](https://github.com/vurdalakov/clipboarddotnet).
+
 ##### Syntax
 
 ```
