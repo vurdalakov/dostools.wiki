@@ -16,10 +16,13 @@ clip </command>
 
 `/text` command extracts text Clipboard.
 
+`/formats` command lists all registered Clipboard formats.
+
 ##### Examples
 
 ```dos
 clip /erase
 clip /parse c:\temp\clipboard.clp
 clip /text c:\temp\clipboard.clp
+clip /formats
 ```
