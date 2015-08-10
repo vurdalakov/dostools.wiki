@@ -10,13 +10,13 @@ It is based on [ClipboardDotNet](https://github.com/vurdalakov/clipboarddotnet) 
 clip </command>
 ```
 
-`/erase` command erases Clipboard.
+`/erase` or `/e` command erases Clipboard.
 
-`/parse` command parses Clipboard content.
+`/parse` or `/p` command parses Clipboard content.
 
-`/text` command extracts text Clipboard.
+`/text` or `/t` command extracts text Clipboard.
 
-`/formats` command lists all registered Clipboard formats.
+`/formats` or `/f` command lists all registered Clipboard formats.
 
 ##### Examples
 
