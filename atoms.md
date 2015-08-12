@@ -30,7 +30,7 @@ atoms -q:50802
 
 ##### Keywords
 
-C#, NtAddAtom, NtFindAtom, NtDeleteAtom, NtQueryInformationAtom
+`C#`, `NtAddAtom`, `NtFindAtom`, `NtDeleteAtom`, `NtQueryInformationAtom`
 
 ##### Links
 
