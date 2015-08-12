@@ -1,36 +1,56 @@
 ##### Overview
 
-`atoms` command-line tool works with Windows global atom table.
+`atoms` command-line tool works with Windows global and user atom tables.
 
 ##### Syntax
 
 ```
 atom <-command>
+
+atom <-command:parameter>
 ```
 
-`-e` command enumerates Windows global atom table strings.
+`-ga` command adds a string to Windows global atom table (GlobalAddAtom).
 
-`-a` command adds a string to Windows global atom table.
+`-gd` command deletes global atom (GlobalDeleteAtom).
 
-`-f` command finds a string in Windows global atom table.
+`-gf` command finds a string in Windows global atom table (GlobalFindAtom).
 
-`-d` command deletes global atom.
+`-gq` command queries basic information about global atom (GlobalGetAtomName).
 
-`-q` command queries basic information about global atom.
+`-ge` command enumerates Windows global atom table strings (GlobalGetAtomName).
+
+`-na` command adds a string to Windows global atom table (NtAddAtom).
+
+`-nd` command deletes global atom (NtDeleteAtom).
+
+`-nf` command finds a string in Windows global atom table (NtFindAtom).
+
+`-nq` command queries basic information about global atom (NtQueryInformationAtom).
+
+`-ne` command enumerates Windows global atom table strings (NtQueryInformationAtom).
+
+`-ua` command adds a string to Windows user atom table (RegisterClipboardFormat).
+
+`-uf` command finds a string in Windows user atom table (GetClipboardFormatName).
+
+`-uq` command queries basic information about user atom (GetClipboardFormatName).
+
+`-ue` command enumerates Windows user atom table strings (GetClipboardFormatName).
 
 ##### Examples
 
 ```dos
-atoms -e
-atoms -a:vurdalakov
-atoms -f:vurdalakov
-atoms -d:50802
-atoms -q:50802
+atoms -na:vurdalakov
+atoms -nd:50802
+atoms -nf:vurdalakov
+atoms -nq:50802
+atoms -ne
 ```
 
 ##### Keywords
 
-`C#`, `NtAddAtom`, `NtFindAtom`, `NtDeleteAtom`, `NtQueryInformationAtom`
+`C#`, `NtAddAtom`, `NtFindAtom`, `NtDeleteAtom`, `NtQueryInformationAtom`, `GlobalAddAtom`, `GlobalDeleteAtom`, `GlobalFindAtom`, `GlobalGetAtomName`, `GetClipboardFormatName`
 
 ##### Links
 
