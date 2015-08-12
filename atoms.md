@@ -8,13 +8,25 @@
 atom <-command>
 ```
 
-`/enumarate` or `/e` command enumerates Windows global atom table strings.
+`-e` command enumerates Windows global atom table strings.
+`-a` command adds a string to Windows global atom table.
+`-f` command finds a string in Windows global atom table.
+`-d` command deletes global atom.
+`-q` command queries basic information about global atom.
 
 ##### Examples
 
 ```dos
 atoms -e
+atoms -a:vurdalakov
+atoms -f:vurdalakov
+atoms -d:50802
+atoms -q:50802
 ```
+
+##### Keywords
+
+C#, NtAddAtom, NtFindAtom, NtDeleteAtom, NtQueryInformationAtom
 
 ##### Links
 
