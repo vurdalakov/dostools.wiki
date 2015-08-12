@@ -10,33 +10,39 @@ atom <-command>
 atom <-command:parameter>
 ```
 
-`-ga` command adds a string to Windows global atom table (GlobalAddAtom).
+###### Global atom table
 
-`-gd` command deletes global atom (GlobalDeleteAtom).
+`-ga` command adds a string to Windows global atom table (`GlobalAddAtom`).
 
-`-gf` command finds a string in Windows global atom table (GlobalFindAtom).
+`-gd` command deletes global atom (`GlobalDeleteAtom`).
 
-`-gq` command queries basic information about global atom (GlobalGetAtomName).
+`-gf` command finds a string in Windows global atom table (`GlobalFindAtom`).
 
-`-ge` command enumerates Windows global atom table strings (GlobalGetAtomName).
+`-gq` command returns global atom name (`GlobalGetAtomName`).
 
-`-na` command adds a string to Windows global atom table (NtAddAtom).
+`-ge` command enumerates Windows global atom table strings (`GlobalGetAtomName`).
 
-`-nd` command deletes global atom (NtDeleteAtom).
+###### Global atom table (using undocumented NTDLL functions)
 
-`-nf` command finds a string in Windows global atom table (NtFindAtom).
+`-na` command adds a string to Windows global atom table (`NtAddAtom`).
 
-`-nq` command queries basic information about global atom (NtQueryInformationAtom).
+`-nd` command deletes global atom (`NtDeleteAtom`).
 
-`-ne` command enumerates Windows global atom table strings (NtQueryInformationAtom).
+`-nf` command finds a string in Windows global atom table (`NtFindAtom`).
 
-`-ua` command adds a string to Windows user atom table (RegisterClipboardFormat).
+`-nq` command queries basic information about global atom (`NtQueryInformationAtom`).
 
-`-uf` command finds a string in Windows user atom table (GetClipboardFormatName).
+`-ne` command enumerates Windows global atom table strings (`NtQueryInformationAtom`).
 
-`-uq` command queries basic information about user atom (GetClipboardFormatName).
+###### User atom table
 
-`-ue` command enumerates Windows user atom table strings (GetClipboardFormatName).
+`-ua` command adds a string to Windows user atom table (`RegisterClipboardFormat`).
+
+`-uf` command finds a string in Windows user atom table (`GetClipboardFormatName`).
+
+`-uq` command returns user atom name (`GetClipboardFormatName`).
+
+`-ue` command enumerates Windows user atom table strings (`GetClipboardFormatName`).
 
 ##### Examples
 
@@ -47,6 +53,10 @@ atoms -nf:vurdalakov
 atoms -nq:50802
 atoms -ne
 ```
+
+##### Reusable classes (C#)
+
+  * [AtomTable.cs](https://github.com/vurdalakov/dostools/blob/master/src/Atoms/AtomTable.cs) - works with Windows global and user atom tables.
 
 ##### Keywords
 
