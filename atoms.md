@@ -9,9 +9,13 @@ atom <-command>
 ```
 
 `-e` command enumerates Windows global atom table strings.
+
 `-a` command adds a string to Windows global atom table.
+
 `-f` command finds a string in Windows global atom table.
+
 `-d` command deletes global atom.
+
 `-q` command queries basic information about global atom.
 
 ##### Examples
