@@ -44,6 +44,10 @@ atom <-command:parameter>
 
 `-ue` command enumerates Windows user atom table strings (`GetClipboardFormatName`).
 
+###### Options
+
+`-silent` shows no error messages; please check exit code
+
 ##### Examples
 
 ```dos
