@@ -15,6 +15,7 @@ Name | Description | Links
 `crc32` | Calculates CRC32 file hashes. | [Details](https://github.com/vurdalakov/crc32)
 `datetime` | Prints date and/or time in specified format. | [Details](https://github.com/vurdalakov/dostools/wiki/datetime)
 `gifdump` | Dumps GIF file structure. | [Details](https://github.com/vurdalakov/abandoned/wiki/GifDump)
+`firmwaretables` | Lists system firmware tables and saves them to binary files. | [Details](https://github.com/vurdalakov/firmwaretables)
 `freplace` | Replaces text in text file. | [Details](https://github.com/vurdalakov/dostools/wiki/FReplace)
 `httptool` | Executes HTTP methods. | [Details](https://github.com/vurdalakov/httptools)
 `randomfile` | Generates a file with given length and random content. | [Details](https://github.com/vurdalakov/randomfile)
