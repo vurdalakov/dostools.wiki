@@ -2,7 +2,7 @@
 
 `bigint` command-line tool performs operations with big integers (more than 64 bit ones).
 
-It is based on [BigInteger](https://msdn.microsoft.com/en-us/library/system.numerics.biginteger.aspx) class.
+It is based on the [System.Numerics.BigInteger](https://msdn.microsoft.com/en-us/library/system.numerics.biginteger.aspx) class.
 
 ##### Syntax
 
@@ -10,9 +10,9 @@ It is based on [BigInteger](https://msdn.microsoft.com/en-us/library/system.nume
 bigint <command> <big integer>
 ```
 
-`fromhex` command converts hex string to big integer. `0x` and `&H` prefixes are allowed but not necessary.
+* `fromhex` command converts hex string to big integer. `0x` and `&H` prefixes are allowed but not necessary.
 
-`tohex` command converts big integer to hex string. Neither `0x` nor `&H` prefixes are added.
+* `tohex` command converts big integer to hex string. Neither `0x` nor `&H` prefixes are added.
 
 ##### Examples
 
