@@ -10,8 +10,8 @@ Name | Description | Links
 ---- | ----------- | ----------------
 `atoms` | Works with Windows global and user atom tables. | [Details](https://github.com/vurdalakov/dostools/wiki/atoms)
 `bencode2json` | Converts a bencode file to a JSON file. | [Details](https://github.com/vurdalakov/bencode2json)
-`clip` | Works with Windows Clipboard | [Details](https://github.com/vurdalakov/dostools/wiki/clip)
-`bigint` | Performs operations with big integers | [Details](https://github.com/vurdalakov/dostools/wiki/bigint)
+`clip` | Works with Windows Clipboard. | [Details](https://github.com/vurdalakov/dostools/wiki/clip)
+`bigint` | Performs operations with big integers. | [Details](https://github.com/vurdalakov/dostools/wiki/bigint)
 `clp` | Saves, restores and parses Windows Clipboard files (.CLP) | [Details](https://github.com/vurdalakov/dostools/wiki/clp)
 `crc32` | Calculates CRC32 file hashes. | [Details](https://github.com/vurdalakov/crc32)
 `datetime` | Prints date and/or time in specified format. | [Details](https://github.com/vurdalakov/dostools/wiki/datetime)
