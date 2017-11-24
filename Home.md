@@ -19,6 +19,7 @@ Name | Description | Links
 `firmwaretables` | Lists system firmware tables and saves them to binary files. | [Details](https://github.com/vurdalakov/firmwaretables)
 `freplace` | Replaces text in text file. | [Details](https://github.com/vurdalakov/dostools/wiki/FReplace)
 `httptool` | Executes HTTP methods. | [Details](https://github.com/vurdalakov/httptools)
+`ntp` | Gets network time from NTP server. | [Details](https://github.com/vurdalakov/dostools/wiki/Ntp)
 `randomfile` | Generates a file with given length and random content. | [Details](https://github.com/vurdalakov/randomfile)
 `rawcmp` | Compares raw content of two files, ignoring metadata and other insignificant data. | [Details](https://github.com/vurdalakov/rawcmp)
 `sleep` | Delays for a specified amount of time. Supports floating point numbers. | [Details](https://github.com/vurdalakov/dostools/wiki/sleep)
